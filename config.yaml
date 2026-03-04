@@ -1,0 +1,28 @@
+# Active robots — ROS2 service topics are derived from these names
+
+robots:
+  - cf176
+  - cf177
+  - cf178
+  - cf179
+  - cf180
+
+#Adversaries
+obstacles:
+  - morokopf
+
+# Sequential waypoints tracing a circle (center 6.5, 1.5; radius 1.5 m)
+waypoints:
+  - { x: 8.00, y: 1.50, z: 1.0, yaw: 0.0, duration: 1.5 }   #   0°
+  - { x: 7.80, y: 2.25, z: 1.0, yaw: 0.0, duration: 1.5 }   #  30°
+  - { x: 7.25, y: 2.80, z: 1.0, yaw: 0.0, duration: 1.5 }   #  60°
+  - { x: 6.50, y: 3.00, z: 1.0, yaw: 0.0, duration: 1.5 }   #  90°
+  - { x: 5.75, y: 2.80, z: 1.0, yaw: 0.0, duration: 1.5 }   # 120°
+  - { x: 5.20, y: 2.25, z: 1.0, yaw: 0.0, duration: 1.5 }   # 150°
+  - { x: 5.00, y: 1.50, z: 1.0, yaw: 0.0, duration: 1.5 }   # 180°
+  - { x: 5.20, y: 0.75, z: 1.0, yaw: 0.0, duration: 1.5 }   # 210°
+  - { x: 5.75, y: 0.20, z: 1.0, yaw: 0.0, duration: 1.5 }   # 240°
+  - { x: 6.50, y: 0.00, z: 1.0, yaw: 0.0, duration: 1.5 }   # 270°
+  - { x: 7.25, y: 0.20, z: 1.0, yaw: 0.0, duration: 1.5 }   # 300°
+  - { x: 7.80, y: 0.75, z: 1.0, yaw: 0.0, duration: 1.5 }   # 330°
+  - { x: 8.00, y: 1.50, z: 1.0, yaw: 0.0, duration: 1.5 }   # 360° (close)
